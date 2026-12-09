@@ -2,6 +2,10 @@
 
 A simple and interactive Card Game built using HTML, CSS, and JavaScript. Click on cards to reveal random numbers and try to find three matching numbers to win the game.
 
+## 🌐 Live Demo
+
+**[Play Card Game](https://muzammil-developer.github.io/Card---Game/)**
+
 ## ✨ Features
 
 - Interactive card flipping.
@@ -10,7 +14,7 @@ A simple and interactive Card Game built using HTML, CSS, and JavaScript. Click 
 - Prevents clicking the same card multiple times.
 - Reset game functionality.
 - Responsive and clean UI.
-- Smooth hover effects and card animations.
+- Smooth hover effects.
 
 ## 🛠️ Technologies Used
 
@@ -24,7 +28,7 @@ A simple and interactive Card Game built using HTML, CSS, and JavaScript. Click 
 2. Click on any card to reveal a random number.
 3. Select up to six cards.
 4. Find three matching numbers to win.
-5. If you don't find three matching numbers, try again!
+5. Otherwise, try again!
 
 ## 📂 Project Structure
 
@@ -43,13 +47,13 @@ Card---Game/
 
 ## 🚀 Installation
 
-Clone this repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/muzammil-developer/Card---Game.git
 ```
 
-Open the project folder:
+Navigate to the project folder:
 
 ```bash
 cd Card---Game
@@ -61,7 +65,7 @@ Open `index.html` in your browser or use VS Code Live Server.
 
 **Muzammil Hussain**
 
-- GitHub: [@muzammil-developer](https://github.com/muzammil-developer)
+GitHub: [@muzammil-developer](https://github.com/muzammil-developer)
 
 ---
 
